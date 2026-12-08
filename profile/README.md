@@ -12,10 +12,10 @@
 
 ### Projects
 
-- [`workspace`](https://github.com/workspace-sh/workspace) - Client applications (TBA)
-- [`workspace-protocol`](https://github.com/workspace-sh/workspace-protocol) - Peer-to-peer (Hypercore) sync and permissions spec (Apache-2.0)
-- [`@workspace.sh/markdown`](https://github.com/workspace-sh/markdown) - React Native Markdown viewer and editor (TBA)
-- [`@workspace.sh/react-native-jsoncanvas`](https://github.com/workspace-sh/react-native-jsoncanvas) - React Native JSON Canvas renderer and editor (MIT)
-- [`table-file-format`](https://github.com/workspace-sh/table-file-format) - An open data matrix file format
-- [`@workspace.sh/react-native-source-editor`](https://github.com/workspace-sh/react-native-source-editor) - A native source code editor for React Native and Expo, with Tree-sitter syntax highlighting
-- [`workspace.sh`](https://github.com/workspace-sh/workspace.sh) - Website, development log (and documentation)
+- [`workspace`](https://github.com/workspace-sh/workspace) `Private` — client applications; opening up ahead of first public release
+- [`workspace-protocol`](https://github.com/workspace-sh/workspace-protocol) `Apache-2.0` — peer-to-peer (Hypercore) sync and permissions spec
+- [`@workspace.sh/markdown`](https://github.com/workspace-sh/markdown) `Private` — React Native Markdown viewer and editor
+- [`@workspace.sh/react-native-jsoncanvas`](https://github.com/workspace-sh/react-native-jsoncanvas) `MIT` — React Native JSON Canvas renderer and editor
+- [`table-file-format`](https://github.com/workspace-sh/table-file-format) `MIT` — an open file format for tabular data
+- [`@workspace.sh/react-native-source-editor`](https://github.com/workspace-sh/react-native-source-editor) `MIT` — native source editor for React Native and Expo, with Tree-sitter highlighting
+- [`workspace.sh`](https://github.com/workspace-sh/workspace.sh) — website, development log, documentation
